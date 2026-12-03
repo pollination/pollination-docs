@@ -54,5 +54,4 @@ Yes. You can find the links under [the FAQ section on our pricing page](https://
 
 ### Can I get a demo of the Revit plugin?
 
-Yes. [See this page for demos](pollination-revit-classic/pollination-revit-plugin-classic-demos.md).
-
+Yes. [See this page for demos](/broken/pages/Rfg2bTLgwAlIBH0E7YR6).

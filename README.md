@@ -75,8 +75,8 @@ In the next couple of months, we will release a new version of the Revit plugin 
 
 If you enjoy detailed step-by-step tutorials, then you should check out the hands-on tutorials for the Revit plugin.
 
-{% content-ref url="revit-plugin/pollination-revit-classic/hands-on-tutorial/" %}
-[hands-on-tutorial](revit-plugin/pollination-revit-classic/hands-on-tutorial/)
+{% content-ref url="/broken/pages/PYMV3n0UX1Pve8Fyk9W3" %}
+[Broken link](/broken/pages/PYMV3n0UX1Pve8Fyk9W3)
 {% endcontent-ref %}
 
 ## <img src=".gitbook/assets/rhino_plugin.png" alt="" data-size="line"> Pollination Rhino Plugin
