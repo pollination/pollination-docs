@@ -19,11 +19,3 @@ See the [supported file formats](supported-file-formats/) section for the full l
 You can use the Model Editor as part of the Pollination Revit plugin. It comes as part of the Revit plugin workflow and as a standalone application.
 
 {% embed url="https://discourse.pollination.solutions/t/model-editor-is-now-available-as-a-standalone-desktop-app-for-easier-access/4241" %}
-
-## Model Editor UI
-
-The screenshot below shows the different sections of the model editor.
-
-<figure><img src="../.gitbook/assets/image (178).png" alt=""><figcaption></figcaption></figure>
-
-See the next page to learn how to use the Model Editor for cleaning up the Revit sample model.
