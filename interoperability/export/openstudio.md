@@ -20,6 +20,15 @@ All energy simulation features of Pollination models are transferred to both the
 <sup>1</sup> Translated to SpaceType objects for easy editing of all spaces with the same program.\
 <sup>2</sup> Translated to SpaceList objects for easy editing of all spaces with the same program.
 
+| Site Attribute      | OpenStudio      | EnergyPlus      |
+| ------------------- | --------------- | --------------- |
+| Site Orientation    | ✅              | ✅              |
+| Geographic Location | ✅              | ✅              |
+| Design Days         | ✅ <sup>3</sup> | ✅ <sup>3</sup> |
+| Annual Weather      | ✅ <sup>3</sup> | ✅ <sup>3</sup> |
+
+<sup>3</sup> Transferrable whenever weather URLs are assigned.
+
 ## In the Pollination Revit Plugin (Model Editor)
 
 Exporting an OSM from the Pollination Model Editor just involves going to the "Export" tab on the left side of the window and selecting "OpenStudio Model (.osm)" as the file format.

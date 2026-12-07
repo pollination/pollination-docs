@@ -20,6 +20,14 @@ Thanks to the open nature of the IDM file format that IDA ICE uses, the Pollinat
 <sup>1</sup> Includes an auto-generated building body to set interior vs. exterior boundary conditions.\
 <sup>2</sup> Zones are exported as Groups in the IDM.
 
+| Site Attribute      | IDA ICE         |
+| ------------------- | --------------- |
+| Site Orientation    | ✅              |
+| Geographic Location | ✅              |
+| Design Days         | ✅ <sup>3</sup> |
+| Annual Weather      | ✅ <sup>3</sup> |
+
+<sup>3</sup> Transferrable whenever weather URLs are assigned.
 
 ## In the Pollination Revit Plugin (Model Editor)
 

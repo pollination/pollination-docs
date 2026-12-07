@@ -20,6 +20,14 @@ Given the limitations of the GEM format, exporting Pollination models to IES-VE 
 <sup>1</sup> Supported via an export option that merges rooms of the same zone (or shared plenums) into a single volume.\
 <sup>2</sup> Map-able to IES-VE Templates through the Pollination Bridge navigator (WIP).
 
+| Site Attribute      | IES-VE          |
+| ------------------- | --------------- |
+| Site Orientation    | ✅              |
+| Geographic Location | ✅              |
+| Design Days         | ✅ <sup>3</sup> |
+| Annual Weather      | ✅ <sup>3</sup> |
+
+<sup>3</sup> Assigned automatically to the closest data available for the project's Geographic Location.
 
 ## In the Pollination Revit Plugin (Model Editor)
 

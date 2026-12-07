@@ -19,6 +19,14 @@ While the native .dsb file format used by DesignBuilder is proprietary and not a
 
 <sup>1</sup> Supported via an export option that merges rooms of the same zone (or shared plenums) into a single volume.
 
+| Site Attribute      | DesignBuilder   |
+| ------------------- | --------------- |
+| Site Orientation    | ✅              |
+| Geographic Location | ✅              |
+| Design Days         | ✅ <sup>2</sup> |
+| Annual Weather      | ✅ <sup>2</sup> |
+
+<sup>2</sup> Assigned automatically to the closest data available for the project's Geographic Location.\
 
 ## In the Pollination Revit Plugin (Model Editor)
 

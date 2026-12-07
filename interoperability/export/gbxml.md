@@ -19,6 +19,15 @@ The Pollination plugins have the ability to export a generic gbXML file with man
 
 <sup>1</sup> Included in the exported data but there is no guarantee that destination software can import them.
 
+| Site Attribute      | gbXML (Generic) |
+| ------------------- | --------------- |
+| Site Orientation    | ✅ <sup>2</sup> |
+| Geographic Location | ✅              |
+| Design Days         | N/A             |
+| Annual Weather      | N/A             |
+
+<sup>2</sup> Transferrable as either a CADModelAzimuth or an explicit geometry rotation.
+
 ## In the Pollination Revit Plugin (Model Editor)
 
 Exporting a gbXML from the Pollination Model Editor just involves going to the "Export" tab on the left side of the window and selecting "Green Building XML (.xml)" as the file format. The exporter comes with a range of options to support the many different ways that gbXML files can be interpreted by destination simulation tools:
