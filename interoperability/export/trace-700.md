@@ -19,6 +19,15 @@ While the native TRACE 700 .TRC file type is proprietary and not a format that t
 
 <sup>1</sup> Exported as Room templates through the TRACE 700 EXP file format.
 
+| Site Attribute       | TRACE 700       | 
+| ------------------- | ---------------- | 
+| Site Orientation    | ✅ <sup>2</sup> |
+| Geographic Location | :x:              |
+| Design Days         | :x:              |
+| Annual Weather      | N/A              |
+
+<sup>2</sup> Supported via an explicit rotation of the gbXML geometry, ensuring azimuths with respect to true North.
+
 ## In the Pollination Revit Plugin (Model Editor)
 
 Exporting an Pollination Model to TRACE 700 technically only requires the export of a gbXML, which is formatted for compatibility with TRACE 700. This can be done by going to the "Export" tab on the left side of the window and selecting "TRACE 700 Files (.zip)" as the file format with "Green Building XML (.xml)" as the "File Type." Importing the resulting gbXML into TRACE 700 will transfer all geometry, zoning, and boundary conditions to TRACE 700.

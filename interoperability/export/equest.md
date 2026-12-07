@@ -21,6 +21,12 @@ Due to the well-documented, text-readable INP file format used by eQuest, nearly
 <sup>2</sup> Translated to switch statements for easy editing of all zones with the same program.\
 <sup>3</sup> Only HVAC grouping is translated and not any HVAC attributes.
 
+| Site Attribute      | eQuest |
+| ------------------- | ------ |
+| Site Orientation    | ✅     |
+| Geographic Location | ✅     |
+| Design Days         | N/A    |
+| Annual Weather      | :x:    |
 
 ## In the Pollination Revit Plugin (Model Editor)
 
