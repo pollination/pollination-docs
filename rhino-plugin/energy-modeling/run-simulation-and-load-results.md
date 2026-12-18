@@ -15,7 +15,6 @@ The `PO_RunSimulation` command and the `PO_Panel` are deprecated. Use the Grassh
 ## Before you start
 
 * Make sure your Rhino model is ready for energy simulation, including program types, construction sets, HVAC systems, and energy settings.
-* For daylight simulation, ensure the sensor grid is added to the model.
 
 {% file src="Run_Energy_Simulation.gh" caption="Download the Grasshopper sample file for energy simulation" %}
 
@@ -56,8 +55,3 @@ Connect the **run** output of Setup Runs to the **runs** input of the [Pollinate
 Connect the **finished_run** output of Check Study Status to the [Check Run Results](../../grasshopper-plugin/grasshopper-user-interface/components/Check_Run_Results.md) component, and connect the resulting assets to the [Load Assets](../../grasshopper-plugin/grasshopper-user-interface/components/Load_Assets.md) component to load them. The energy simulation results include an HTML report that you can open in your browser to review the simulation.
 
 ![Load results](20261217-2313-45.9288167.gif)
-
-# Setup a daylight simulation
-
-![Daylight Simulation Example](image-1.png)
-{% file src="Run_Daylight_Simulation.gh" caption="Download the Grasshopper sample file for energy simulation" %}
