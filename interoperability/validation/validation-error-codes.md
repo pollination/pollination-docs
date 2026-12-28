@@ -289,6 +289,17 @@ The easiest way to address the issue is to create a small gap (at least a half o
 
 This can be accomplished in the model editor by using the [Split](https://docs.pollination.solutions/user-manual/model-editor/commands/alphabetically/me_split) command with a non-zero "Gap Distance" to effectively introduce a gap along a line that runs from the outer-most boundary of the story to the courtyard.
 
+## IESVE Error Codes
+
+### 040101
+
+**Tiny Wall Geometry** - The room contains a wall that is narrower than the 10mm tolerance that IESVE uses to solve adjacencies between rooms but is still larger than the model tolerance specified in the Pollination or Ladybug Tools software. This may result in IESVE producing a warning about intersecting rooms when the exported GEM is imported to IESVE.
+
+Because the wall is so narrow, the impact that it has on energy simulation results is often negligible and so it is safe to ignore this validation error if you are comfortable with simulating in IESVE without resolving all the warnings it reports. However, if you wish to eliminate all warnings in IESVE, this case is typically most easily resolved by using the [Align](https://docs.pollination.solutions/user-manual/model-editor/commands/alphabetically/me_align) command with a small distance to remove the small wall segment.
+
+Changing the Pollination model tolerance to be greater than or equal to 10mm will also resolve this issue but this may produce undesirable results when trying to model complex roof or fenestration geometry, since these might require the finer tolerance to represent these details well in IESVE.
+
+
 ## Dragonfly Error Codes
 
 ### 100001
